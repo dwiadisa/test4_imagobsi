@@ -4,3 +4,5 @@ autopep8
 
 # App
 flask
+requests
+beautifulsoup4
